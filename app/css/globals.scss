@@ -1,0 +1,79 @@
+@use "tailwindcss";
+
+:root {
+  --foreground-rgb: 230, 255, 240;
+  --bg-primary: #001a0f;
+  --bg-secondary: #002618;
+  --matrix-green: #00ff41;
+  --teal: #00ffaa;
+  --bright-lime: #39ff14;
+  --dark-card: #001410;
+  --text-primary: #e6fff0;
+  --text-secondary: #b8f5d1;
+  --text-muted: #8cd9b3;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 230, 255, 240;
+  }
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(135deg, #001a0f 0%, #002618 100%);
+  background-attachment: fixed;
+}
+
+#sticky-card-1 {
+  --index: 1;
+}
+
+#sticky-card-2 {
+  --index: 2;
+}
+
+#sticky-card-3 {
+  --index: 3;
+}
+
+#sticky-card-4 {
+  --index: 4;
+}
+
+#sticky-card-5 {
+  --index: 5;
+}
+
+#sticky-card-6 {
+  --index: 6;
+}
+
+#sticky-card-7 {
+  --index: 7;
+}
+
+.sticky-card {
+  // padding-top: calc(var(--index) * 2.5rem);
+  top: calc(var(--index) * 4rem);
+}
+
+.blink {
+  animation: blink-animation 1.5s steps(2, start) infinite;
+}
+
+@keyframes blink-animation {
+  to {
+    opacity: 0.7;
+  }
+}
+
+/* Matrix rain effect (optional enhancement) */
+@keyframes matrix-glow {
+  0%, 100% {
+    text-shadow: 0 0 10px rgba(0, 255, 65, 0.5);
+  }
+  50% {
+    text-shadow: 0 0 20px rgba(0, 255, 65, 0.8), 0 0 30px rgba(0, 255, 170, 0.5);
+  }
+}
