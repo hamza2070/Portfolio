@@ -77,3 +77,20 @@ body {
     text-shadow: 0 0 20px rgba(0, 255, 65, 0.8), 0 0 30px rgba(0, 255, 170, 0.5);
   }
 }
+
+/* Backdrop blur fix for Windows Chrome */
+@supports ((-webkit-backdrop-filter: none) or (backdrop-filter: none)) {
+  .backdrop-blur-sm,
+  .backdrop-blur-md {
+    -webkit-backdrop-filter: blur(12px) saturate(150%);
+    backdrop-filter: blur(12px) saturate(150%);
+  }
+}
+
+/* Fallback for browsers that don't support backdrop-filter */
+@supports not ((-webkit-backdrop-filter: none) or (backdrop-filter: none)) {
+  .backdrop-blur-sm,
+  .backdrop-blur-md {
+    background-color: rgba(0, 20, 16, 0.95) !important;
+  }
+}

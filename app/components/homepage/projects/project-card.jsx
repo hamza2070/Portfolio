@@ -5,7 +5,7 @@ import * as React from 'react';
 function ProjectCard({ project }) {
 
   return (
-    <div className="border-matrix-green/30 relative rounded-lg border bg-matrix-card w-full shadow-matrix backdrop-blur-sm">
+    <div className="border-matrix-green/30 relative rounded-lg border bg-matrix-card/95 w-full shadow-matrix backdrop-blur-md backdrop-saturate-150" style={{ WebkitBackdropFilter: 'blur(12px) saturate(150%)', backdropFilter: 'blur(12px) saturate(150%)' }}>
       <div className="flex flex-row">
         <div className="h-[1px] w-full bg-gradient-to-r from-transparent via-matrix-green to-matrix-teal"></div>
         <div className="h-[1px] w-full bg-gradient-to-r from-matrix-teal to-transparent"></div>
